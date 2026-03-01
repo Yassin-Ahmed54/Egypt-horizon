@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">Egypt horizon</title>
+    <link rel="shortcut icon" href="Fav-icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">E</div>
+                <span data-i18n="logo">Egypt horizon</span>
+            </div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-target="home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-target="places" data-i18n="nav_places">Places</a></li>
+                    <li><a href="#" class="nav-link" data-target="about" data-i18n="nav_about">About</a></li>
+                    <li><a href="#" class="nav-link" data-target="contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="lang-btn" id="lang-toggle">
+                    <i class="fas fa-globe"></i>
+                    <span id="lang-text">العربية</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 data-i18n="hero_title">Explore the Wonders of Egypt</h1>
+                <p data-i18n="hero_subtitle">Journey through 5,000 years of history and discover breathtaking landscapes</p>
+                <button class="btn btn-primary" id="hero-explore-btn" data-i18n="hero_btn">
+                    Explore Destinations &nbsp; <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </section>
+        <section class="destinations">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="destinations_title">Popular Tourist Destinations</h2>
+                    <p data-i18n="destinations_subtitle">Discover the most amazing places in Egypt</p>
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=600&q=80" alt="Pyramids of Giza">
+                            <div class="badge"><span data-i18n="badge_starting">Starting from</span> 100 <span data-i18n="currency">EGP</span></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="dest_pyramids_title">Pyramids of Giza</h3>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> <span data-i18n="dest_pyramids_loc">Giza, Cairo</span>
+                            </div>
+                            <p data-i18n="dest_pyramids_desc">The Great Pyramids of Giza are among the most iconic monuments in the world. Built over 4,500 years ago, these magnificent structures continue to amaze visitors...</p>
+                            <button class="btn btn-primary view-details" data-destination="pyramids" data-i18n="btn_view_details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="Museum.jpg" alt="Egyptian Museum">
+                            <div class="badge"><span data-i18n="badge_starting">Starting from</span> 90 <span data-i18n="currency">EGP</span></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="dest_museum_title">Egyptian Museum</h3>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> <span data-i18n="dest_museum_loc">Tahrir Square, Cairo</span>
+                            </div>
+                            <p data-i18n="dest_museum_desc">The Egyptian Museum in Cairo houses the world's largest collection of ancient Egyptian artifacts. Explore over 120,000 items including the treasur...</p>
+                            <button class="btn btn-primary view-details" data-destination="museum" data-i18n="btn_view_details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="Karnak Temple.jpg" alt="Karnak Temple">
+                            <div class="badge"><span data-i18n="badge_starting">Starting from</span> 110 <span data-i18n="currency">EGP</span></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="dest_karnak_title">Karnak Temple</h3>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> <span data-i18n="dest_karnak_loc">Luxor, Upper Egypt</span>
+                            </div>
+                            <p data-i18n="dest_karnak_desc">Karnak Temple is the largest ancient religious site in the world. This vast complex of temples, chapels, and pylons was built over 2,000 years....</p>
+                            <button class="btn btn-primary view-details" data-destination="karnak" data-i18n="btn_view_details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="VALLEY.jpg" alt="Valley of the Kings">
+                            <div class="badge"><span data-i18n="badge_starting">Starting from</span> 120 <span data-i18n="currency">EGP</span></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="dest_valley_title">Valley of the Kings</h3>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> <span data-i18n="dest_valley_loc">West Bank, Luxor</span>
+                            </div>
+                            <p data-i18n="dest_valley_desc">The Valley of the Kings served as the royal burial ground for pharaohs of the New Kingdom. Discover the elaborately decorated tombs...</p>
+                            <button class="btn btn-primary view-details" data-destination="valley" data-i18n="btn_view_details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="Sharm.jpg" alt="Sharm El Sheikh">
+                            <div class="badge"><span data-i18n="badge_starting">Starting from</span> 75 <span data-i18n="currency">EGP</span></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="dest_sharm_title">Sharm El Sheikh</h3>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> <span data-i18n="dest_sharm_loc">South Sinai</span>
+                            </div>
+                            <p data-i18n="dest_sharm_desc">Sharm El Sheikh is Egypt's premier beach resort destination on the Red Sea. Famous for its crystal-clear waters, vibrant coral reefs, and diverse...</p>
+                            <button class="btn btn-primary view-details" data-destination="sharm" data-i18n="btn_view_details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="Hurghada.jpg" alt="Hurghada">
+                            <div class="badge"><span data-i18n="badge_starting">Starting from</span> 70 <span data-i18n="currency">EGP</span></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="dest_hurghada_title">Hurghada</h3>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> <span data-i18n="dest_hurghada_loc">Red Sea Governorate</span>
+                            </div>
+                            <p data-i18n="dest_hurghada_desc">Hurghada is a vibrant coastal city on the Red Sea, renowned for its year-round sunshine, beautiful beaches, and world-class diving sites. Explore...</p>
+                            <button class="btn btn-primary view-details" data-destination="hurghada" data-i18n="btn_view_details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section id="details-view" class="details-view hidden">
+        <div class="container">
+            <div class="back-nav">
+                <a href="#" class="back-link" id="back-to-home">
+                    <i class="fas fa-arrow-left"></i> <span data-i18n="details_back">Back to Home</span>
+                </a>
+            </div>
+            <div class="details-grid">
+                <div class="details-main">
+                    <img src="" alt="" class="details-hero-img" id="details-img">
+                    <div class="details-info">
+                        <h1 id="details-title" data-i18n="dest_pyramids_title">Pyramids of Giza</h1>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i> <span id="details-loc" data-i18n="dest_pyramids_loc">Giza, Cairo</span>
+                        </div>
+                        <div class="about-section">
+                            <h2 data-i18n="details_about">About</h2>
+                            <p id="details-desc" data-i18n="dest_pyramids_desc">The Great Pyramids of Giza are among the most iconic monuments in the world. Built over 4,500 years ago, these magnificent structures continue to amaze visitors with their grandeur and mystery. Visit the last remaining wonder of the ancient world.</p>
+                        </div>
+                        <h2 data-i18n="details_prices">Ticket Prices</h2>
+                        <div class="price-cards">
+                            <div class="price-card adult">
+                                <div class="type" data-i18n="ticket_adult_label">Adult</div>
+                                <div class="price"><span id="price-adult">200</span> <span data-i18n="currency">EGP</span></div>
+                                <div class="per-person" data-i18n="details_per_person">per person</div>
+                            </div>
+                            <div class="price-card student">
+                                <div class="type" data-i18n="ticket_student_label">Student</div>
+                                <div class="price"><span id="price-student">100</span> <span data-i18n="currency">EGP</span></div>
+                                <div class="per-person" data-i18n="details_per_person">per person</div>
+                            </div>
+                            <div class="price-card vip">
+                                <div class="type" data-i18n="ticket_vip_label">VIP</div>
+                                <div class="price"><span id="price-vip">500</span> <span data-i18n="currency">EGP</span></div>
+                                <div class="per-person" data-i18n="details_per_person">per person</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="booking-sidebar">
+                    <div class="booking-form-card">
+                        <h2 data-i18n="booking_title">Booking Form</h2>
+                        <form id="booking-form">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> <span data-i18n="form_name">Full Name</span></label>
+                                <input type="text" placeholder="Full Name" required data-i18n-attr="placeholder:form_name_placeholder">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope"></i> <span data-i18n="form_email">Email Address</span></label>
+                                <input type="email" placeholder="Email Address" required data-i18n-attr="placeholder:form_email_placeholder">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-calendar-alt"></i> <span data-i18n="form_date">Visit Date</span></label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-users"></i> <span data-i18n="form_visitors">Number of Visitors</span></label>
+                                <input type="number" value="1" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-ticket-alt"></i> <span data-i18n="form_ticket">Ticket Type</span></label>
+                                <select required id="ticket-type">
+                                    <option value="" data-i18n="ticket_select">Select ticket type</option>
+                                    <option value="adult" data-i18n="ticket_adult">Adult - 200 EGP</option>
+                                    <option value="student" data-i18n="ticket_student">Student - 100 EGP</option>
+                                    <option value="vip" data-i18n="ticket_vip">VIP - 500 EGP</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary" data-i18n="btn_submit">Submit Booking</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact-view" class="contact-view hidden">
+        <div class="container">
+            <div class="contact-card">
+                <h1 data-i18n="contact_title">Contact Us</h1>
+                <h2 data-i18n="contact_subtitle">Get in Touch</h2>
+                <p class="contact-desc" data-i18n="contact_desc">Have questions about your trip to Egypt? Our team is here to help you plan the perfect Egyptian adventure.</p>
+                <div class="contact-grid">
+                    <div class="contact-info-box">
+                        <h3 data-i18n="contact_phone_label">Phone</h3>
+                        <p>+20 123 456 7890</p>
+                        <p>+20 987 654 3210</p>
+                    </div>
+                    <div class="contact-info-box">
+                        <h3 data-i18n="contact_email_label">Email</h3>
+                        <p>info@Egypthorizon.com</p>
+                        <p>support@Egypthorizon.com</p>
+                    </div>
+                    <div class="contact-info-box">
+                        <h3 data-i18n="contact_address_label">Address</h3>
+                        <p data-i18n="contact_addr_line1">123 Tahrir Street</p>
+                        <p data-i18n="contact_addr_line2">Cairo, Egypt</p>
+                    </div>
+                    <div class="contact-info-box">
+                        <h3 data-i18n="contact_hours_label">Working Hours</h3>
+                        <p data-i18n="contact_hours_days">Sunday - Thursday: 9AM - 6PM</p>
+                        <p data-i18n="contact_hours_closed">Friday - Saturday: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about-view" class="about-view hidden">
+        <div class="container">
+            <div class="about-card">
+                <h1 data-i18n="about_title">About Egypt horizon</h1>
+                <p data-i18n="about_p1">Welcome to Discover Egypt, your premier gateway to exploring the magnificent wonders of ancient and modern Egypt. With over 5,000 years of history, Egypt offers an unparalleled journey through time, from the majestic pyramids to the vibrant Red Sea resorts.</p>
+                <p data-i18n="about_p2">Our mission is to make Egyptian tourism accessible to everyone, providing comprehensive information about the country's most iconic destinations, competitive pricing, and a seamless booking experience.</p>
+                <p data-i18n="about_p3">Whether you're fascinated by ancient pharaonic civilization, seeking adventure in the desert, or looking to relax on pristine beaches, Egypt has something extraordinary for every traveler.</p>
+                <p class="about-cta" data-i18n="about_cta">Start your Egyptian adventure today and create memories that will last a lifetime!</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <div class="logo-icon">E</div>
+                        <span data-i18n="logo">Egypt horizon</span>
+                    </div>
+                    <p data-i18n="footer_desc">Your trusted guide to exploring the magnificent wonders of Egypt. We offer the best tourist experiences across ancient monuments and modern attractions.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_links_title">Quick Links</h4>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-target="home" data-i18n="nav_home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-target="places" data-i18n="nav_places">Places</a></li>
+                        <li><a href="#" class="nav-link" data-target="about" data-i18n="nav_about">About</a></li>
+                        <li><a href="#" class="nav-link" data-target="contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-i18n="footer_contact_title">Contact</h4>
+                    <p><i class="fas fa-phone"></i> +20 123 456 7890</p>
+                    <p><i class="fas fa-envelope"></i> info@Egypthorizon.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="contact_addr_line2">Cairo, Egypt</span></p>
+                    <div class="socials">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 <span data-i18n="logo">Egypt horizon</span>. <span data-i18n="footer_rights">All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
